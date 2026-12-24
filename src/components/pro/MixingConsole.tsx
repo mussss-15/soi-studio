@@ -34,11 +34,13 @@ export function MixingConsole() {
 
   return (
     <section className="hw-panel flex flex-col gap-3 rounded-xl p-3">
-      <div className="flex items-center justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-1.5">
         <h3 className="font-display text-xs font-bold uppercase tracking-wider text-[#F2F0EB]">
           Mixing Console &amp; Master Bus FX
         </h3>
-        <span className="font-mono text-[10px] text-[#3CC68B]">Brickwall Limiter -1.2 dB</span>
+        <span className="whitespace-nowrap font-mono text-[10px] text-[#3CC68B]">
+          Limiter -1.2 dB
+        </span>
       </div>
 
       <div className="grid grid-cols-1 gap-3 xl:grid-cols-[1fr_360px]">

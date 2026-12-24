@@ -65,7 +65,7 @@ export function ProModeView() {
             <DrumSequencer />
             <PianoRoll />
           </div>
-          <div className="min-w-0">
+          <div className="min-w-0 lg:sticky lg:top-16 lg:self-start">
             <SynthRack />
           </div>
         </div>

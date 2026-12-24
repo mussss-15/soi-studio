@@ -31,24 +31,24 @@ export function ArrangementTimeline() {
   return (
     <section className="hw-panel flex flex-col gap-2.5 rounded-xl p-3">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <h3 className="font-display text-xs font-bold uppercase tracking-wider text-[#F2F0EB]">
             Arrangement Timeline
           </h3>
-          <span className="rounded bg-[#22262E] px-1.5 py-0.5 font-mono text-[10px] text-[#C9C6BE]">
+          <span className="whitespace-nowrap rounded bg-[#22262E] px-1.5 py-0.5 font-mono text-[10px] text-[#C9C6BE]">
             {project.arrangement.length} blocks · {totalBars} bars
           </span>
           <button
             type="button"
             onClick={() => setPlaybackMode(project.playbackMode === 'song' ? 'pattern' : 'song')}
-            className={`inline-flex items-center gap-1 rounded px-2 py-0.5 text-[10px] font-semibold ${
+            className={`inline-flex items-center gap-1 whitespace-nowrap rounded px-2 py-0.5 text-[10px] font-semibold ${
               project.playbackMode === 'song'
                 ? 'bg-[#3CC68B] text-[#0E1311]'
                 : 'bg-[#22262E] text-[#98968F]'
             }`}
           >
             <Repeat className="h-2.5 w-2.5" />
-            <span>{project.playbackMode === 'song' ? 'Playing Song' : 'Switch to Song'}</span>
+            <span>{project.playbackMode === 'song' ? 'Playing Song' : 'Song Mode'}</span>
           </button>
         </div>
 

@@ -75,13 +75,13 @@ export function EasyModeView() {
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-5">
         <FeelControls />
-        <div className="flex flex-col gap-4 sm:gap-5">
-          <SmartRemixBar />
-          <StructureToggle />
-        </div>
+        <InstrumentPads />
       </div>
 
-      <InstrumentPads />
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-5">
+        <SmartRemixBar />
+        <StructureToggle />
+      </div>
     </main>
   );
 }

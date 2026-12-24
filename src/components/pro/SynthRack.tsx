@@ -32,7 +32,7 @@ export function SynthRack() {
   };
 
   return (
-    <section className="hw-panel flex h-full flex-col gap-3 rounded-xl p-3">
+    <section className="hw-panel flex flex-col gap-3 rounded-xl p-3">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 className="font-display text-xs font-bold uppercase tracking-wider text-[#F2F0EB]">
           Synth &amp; Sound Design
@@ -66,10 +66,13 @@ export function SynthRack() {
         >
           {SYNTH_ENGINES.map((eng) => (
             <option key={eng.id} value={eng.id} className="bg-[#17191E] text-[#F2F0EB]">
-              {eng.label} — {eng.hint}
+              {eng.label}
             </option>
           ))}
         </select>
+        <p className="mt-1.5 text-[10px] text-[#98968F]">
+          {SYNTH_ENGINES.find((e) => e.id === params.engine)?.hint}
+        </p>
       </div>
 
       {/* ADSR Envelope */}
