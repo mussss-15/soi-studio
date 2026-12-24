@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chassis: #101114;
+  --color-surface: #17191e;
+  --color-panel: #1f2229;
+  --color-control: #282c35;
+  --color-control-hover: #323742;
+  --color-edge: #343843;
+  --color-ink: #f2f0eb;
+  --color-muted: #98968f;
+  --color-amber: #e8a33d;
+  --color-amber-bright: #f5bc5b;
+  --color-coral: #df5a49;
+  --color-mint: #3cc68b;
+  --font-sans: "IBM Plex Sans Thai", "Space Grotesk", system-ui, sans-serif;
+  --font-display: "Space Grotesk", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #101114;
+    color: #f2f0eb;
+    font-family: "IBM Plex Sans Thai", "Space Grotesk", system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-image: radial-gradient(circle at 50% 0%, rgba(232, 163, 61, 0.045) 0%, transparent 55%),
+      linear-gradient(180deg, #101114 0%, #0d0e11 100%);
+  }
+
+  button,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+}
+
+/* Tactile anodized hardware panels */
+.hw-panel {
+  background: linear-gradient(180deg, #1b1e24 0%, #15171c 100%);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.hw-well {
+  background: #121418;
+  border: 1px solid rgba(255, 255, 255, 0.055);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+/* Custom hardware sliders */
+input[type="range"].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: #282c35;
+  outline: none;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f5bc5b 0%, #d9912b 100%);
+  border: 2px solid #15171c;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  transition: transform 0.12s ease;
+}
+
+input[type="range"].studio-slider::-webkit-slider-thumb:active {
+  transform: scale(1.12);
+}
+
+input[type="range"].studio-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #f5bc5b 0%, #d9912b 100%);
+  border: 2px solid #15171c;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+}
+
+input[type="range"].studio-slider-compact {
+  height: 5px;
+}
+
+input[type="range"].studio-slider-compact::-webkit-slider-thumb {
+  width: 14px;
+  height: 14px;
+}
+
+input[type="range"].studio-slider-compact::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+}
+
+input[type="range"].studio-slider-mint::-webkit-slider-thumb {
+  background: linear-gradient(180deg, #54dba1 0%, #2ea873 100%);
+}
+
+input[type="range"].studio-slider-mint::-moz-range-thumb {
+  background: linear-gradient(180deg, #54dba1 0%, #2ea873 100%);
+}
+
+input[type="range"].studio-slider-coral::-webkit-slider-thumb {
+  background: linear-gradient(180deg, #ef7464 0%, #c84535 100%);
+}
+
+input[type="range"].studio-slider-coral::-moz-range-thumb {
+  background: linear-gradient(180deg, #ef7464 0%, #c84535 100%);
+}
+
+/* Vertical mixer fader */
+input[type="range"].studio-fader-v {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 120px;
+  height: 6px;
+  border-radius: 999px;
+  background: #101114;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transform: rotate(-90deg);
+  cursor: pointer;
+}
+
+input[type="range"].studio-fader-v::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 28px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #4b505d 0%, #f2f0eb 48%, #f2f0eb 52%, #4b505d 100%);
+  border: 1px solid #0d0e11;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+/* Refined scrollbars for DAW panes */
+.studio-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #3a3f4b #14161b;
+}
+
+.studio-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: #14161b;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #3a3f4b;
+  border-radius: 999px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4e5566;
+}
